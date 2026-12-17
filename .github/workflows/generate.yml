@@ -119,4 +119,3 @@ jobs:
       - name: Zakonczenie
         run: |
           echo "Agent zakonczyl dzialanie"
-ma menu kontekstowe
